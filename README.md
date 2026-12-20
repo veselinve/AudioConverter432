@@ -42,7 +42,7 @@ Planetary resonance
 
 ## 🖥 Screenshot
 
-<img width="677" height="205" alt="converter" src="https://github.com/user-attachments/assets/fcf41390-c320-47ca-abdb-b27aa659c335" />
+<img width="687" alt="Batch 432 Hz Converter GUI" src="docs/screenshot.png" />
 
 
 ---
